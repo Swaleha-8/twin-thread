@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>twin&thread</title>
+    <link rel="stylesheet" href="shop.css">
+<script>
+    let position = 0;
+    let imagesname = ["home1.jpg.png", "home2.jpg.png" ];
+    function changeImage() {
+        if (position > 1) {
+            position = 0;
+        }
+        document.getElementById("myimage").src = 
+         imagesname[position];
+        position = position + 1;
+    }
+    setInterval(changeImage, 2000);
+</script>
+</head>
+<body>
+    <header>
+        <a href="" class="logo">twin&thread</a>
+        <div class="group">
+            <ul class="nav">
+                <li><a href="web1.html">Home</a></li>
+                <li><a href="new.html">New Arrivals</a></li>
+                <li><a href="shop.html">Shop by</a></li>
+                <li><a href="sale.html">Sale</a></li>
+            </ul>
+        </div>
+          <form>
+          <input type="text" placeholder="Search here...">
+          <button type="submit">Search</button>
+          </form>
+        </div>
+    </header> 
+    <img id="myimage" src="home1.jpg.png" height="700px" width="100%"/>
+    <section id="winter">
+        <h3>Winter Collection</h3>
+        <div class="win">
+            <img src="w4.jpg" width="300" height="400">
+            <img src="w5.jpg" width="300" height="400">
+            <img src="w6.jpg" width="300" height="400">
+            <img src="w1.png" width="300" height="400">
+        </div>
+
+        <h3>Summer Collection</h3>
+        <div class="sum">
+            <img src="s1.jpg" width="300" height="400">
+            <img src="s2.jpg" width="300" height="400">
+            <img src="s3.jpg" width="300" height="400">
+            <img src="w1.png" width="300" height="400">
+        </div>
+    </section>
+</body>
+</html>
